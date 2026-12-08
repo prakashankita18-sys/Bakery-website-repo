@@ -130,7 +130,7 @@ The objective of this project is to develop a modern bakery website that provide
 
 **ANKITA PRAKASH**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: (https://github.com/prakashankita18-sys/Bakery-website-repo)
 
 ## 📄 License
 
